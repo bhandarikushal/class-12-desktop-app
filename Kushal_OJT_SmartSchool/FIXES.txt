@@ -1,0 +1,37 @@
+Shree Saraswati Secondary School Management System
+
+Fix applied:
+- EntityPage no longer appends "ORDER BY Id DESC" to joined queries.
+- Joined sections such as Classes, Subjects, Attendance, Fees, Examinations,
+  and Results previously produced SQLite Error 1: ambiguous column name: Id.
+- All entity SELECT statements select the record Id as their first column, so
+  EntityPage now uses "ORDER BY 1 DESC", which works for both simple and joined
+  queries.
+
+This fixes the navigation popup across all database-backed sections.
+
+Student grid display update:
+- Reduced the Student Information table to essential columns only: Roll No, Admission No, Full Name, Gender, Date of Birth, Phone, Class, Status.
+- Add/Edit student form and database fields remain unchanged.
+- No other modules or navigation were changed.
+
+
+UI layout fix:
+- Fixed the WinForms Dock/Z-order of the main content, header and sidebar.
+- The sidebar previously appeared on top of the Reports & Printing page,
+  hiding the left side of labels, dropdowns and buttons.
+- The content panel now occupies only the area to the right of the sidebar
+  and below the top header.
+- The header remains at the top, the sidebar remains on the left, and page
+  content is no longer covered.
+
+2026-08-11 UI/feature update:
+- Added an attractive Shree Saraswati school crest logo to the main sidebar.
+- Replaced the old placeholder Attendance page with a functional Student Attendance screen.
+- Added class/date filters, Mark All Present/Absent, editable status/remarks and Save Attendance.
+- Added a separate Staff Attendance screen for teaching staff.
+- Added StaffAttendance database table and dashboard staff attendance counts.
+- Replaced the School Calendar placeholder with a functional calendar and event manager.
+- Calendar supports holidays, examinations, meetings, sports and school programs with add/edit/delete.
+- Calendar dates containing events are highlighted.
+- Added sample school calendar events for a realistic first launch.

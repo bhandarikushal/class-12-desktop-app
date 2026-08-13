@@ -1,0 +1,21 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Nullable>disable</Nullable>
+    <UseWindowsForms>true</UseWindowsForms>
+    <EnableWindowsTargeting>true</EnableWindowsTargeting>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AssemblyName>ShreeSaraswatiSSMS</AssemblyName>
+    <RootNamespace>ShreeSaraswatiSSMS</RootNamespace>
+    <Version>1.0.0</Version>
+    <Company>Shree Saraswati Secondary School</Company>
+    <Product>Shree Saraswati Secondary School - Management System</Product>
+    <Authors>Shree Saraswati Secondary School</Authors>
+    <LangVersion>latest</LangVersion>
+    <GenerateAssemblyInfo>true</GenerateAssemblyInfo>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.Data.Sqlite" Version="8.0.8" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,13 @@
+ENHANCED FEATURES
+=================
+1. Expanded Student Management with complete personal and family details.
+2. Added Classes 1-12, sections A/B and demo academic data.
+3. Added student marksheet preview/print.
+4. Added fee bill/payment receipt preview/print.
+5. Added complete student profile preview/print.
+6. Added Reports & Printing navigation.
+7. Added database migration for older school.db files.
+8. Added demo attendance, exams, results and fee transactions.
+9. Existing login, dashboard and CRUD features retained.
+
+Printing is performed through Windows PrintPreviewDialog and the normal Print button.
